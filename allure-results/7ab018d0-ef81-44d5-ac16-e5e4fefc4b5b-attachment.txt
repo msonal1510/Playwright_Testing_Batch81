@@ -1,0 +1,36 @@
+{
+  metaData: [
+    {
+      name: 'USERNAME',
+      dbColumnName: 'USERNAME',
+      nullable: true,
+      dbType: [DbType DB_TYPE_VARCHAR],
+      isJson: false,
+      isOson: false,
+      byteSize: 50,
+      dbTypeName: 'VARCHAR2',
+      fetchType: [DbType DB_TYPE_VARCHAR]
+    },
+    {
+      name: 'PASSWORD',
+      dbColumnName: 'PASSWORD',
+      nullable: true,
+      dbType: [DbType DB_TYPE_VARCHAR],
+      isJson: false,
+      isOson: false,
+      byteSize: 50,
+      dbTypeName: 'VARCHAR2',
+      fetchType: [DbType DB_TYPE_VARCHAR]
+    }
+  ],
+  rows: [ [ 'sureshit', 'sureshit' ] ]
+}
+sureshit sureshit
+Application opened
+waited for this much 3000
+Logged in successfully
+waited for this much 3000
+Title verified
+waited for this much 3000
+Application closed
+waited for this much 3000

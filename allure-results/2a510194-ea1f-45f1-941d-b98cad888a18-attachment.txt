@@ -1,0 +1,8 @@
+Application opened
+waited for this much 3000
+Logged in successfully
+waited for this much 3000
+Title verified
+waited for this much 3000
+Application closed
+waited for this much 3000
