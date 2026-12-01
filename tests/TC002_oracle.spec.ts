@@ -10,7 +10,7 @@ import oracledb from 'oracledb';
 test('login_Logout',async({page})=>{
 
     BaseClass.page=page;
-   const dbconnection = await OracleDB.getConnection({
+  /* const dbconnection = await OracleDB.getConnection({
            user :"system",
            password : "admin",
            connectString : "192.168.1.40:1521/xe"
@@ -26,11 +26,11 @@ test('login_Logout',async({page})=>{
            dbpassword = result.rows[i][1];
        }
            console.log(dbusername,dbpassword);
-    
+    */
     
     await Commonfunc.openApllication('https://sureshitacademy.in/hrms/login.php');
     await Commonfunc.waitstatment(3000);
-    await Login.login_application(dbusername,dbpassword);
+    await Login.login_application("sureshit","sureshit");
     await Commonfunc.waitstatment(3000);
     await Verify.verifytitile('SureshIT');
     await Commonfunc.waitstatment(3000);
