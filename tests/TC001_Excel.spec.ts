@@ -20,8 +20,10 @@ test('login_Logout',async({page})=>{
     await Commonfunc.openApllication('https://sureshitacademy.in/hrms/login.php');
     await Commonfunc.waitstatment(3000);
     await Login.login_application(uname,pwd);
+    console.log('Login successfully');
     await Commonfunc.waitstatment(3000);
     await Verify.verifytitile('SureshIT');
+    console.log('Title verified');
     await Commonfunc.waitstatment(3000);
     await Logout.logout_application();
     await Commonfunc.waitstatment(3000);
